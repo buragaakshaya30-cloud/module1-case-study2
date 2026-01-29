@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">TajMahal Information</string>
+
+    <!-- Image Description -->
+    <string name="paris_eiffel_tower_desc">Taj Mahal is one of the most famous monuments in the world.
+It is located in Agra, Uttar Pradesh, India.</string>
+
+    <!-- About Paris -->
+    <string name="about_paris">The Taj Mahal is a world-famous historical monument located in Agra, Uttar Pradesh, India.
+It was built by Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal.
+Construction started in 1632 and took about 22 years to complete.
+
+The Taj Mahal is made of white marble and is known for its beautiful architecture, symmetry, and gardens.
+It is a symbol of love, peace, and devotion.
+Because of its beauty and importance, it attracts millions of visitors every year.
+
+In 1983, the Taj Mahal was declared a UNESCO World Heritage Site and is also one of the Seven Wonders of the World.</string>
+
+    <!-- Key Facts -->
+    <string name="key_facts">Location: Agra, Uttar Pradesh, India
+        Built by: Mughal Emperor Shah Jahan,
+        Dedicated to: Mumtaz Mahal,
+        Construction period: 1632 – 1653,
+        Material used: White marble,
+        UNESCO status: World Heritage Site (1983),
+        Famous for: Symbol of love and beautiful architecture,
+        Visitors: Millions of tourists every year.</string>
+
+    <!-- Links -->
+    <string name="official_website">Official TajMahal Website: https://www.tajmahal.gov.in/</string>
+    <string name="wikipedia_link">Wikipedia: https://en.wikipedia.org/wiki/Taj_Mahal</string>
+    <string name="tourism_link">Tourism Information: https://www.tajmahal.gov.in/</string>
+</resources>
